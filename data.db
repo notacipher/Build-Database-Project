@@ -1,0 +1,48 @@
+SET	name	Carlos
+DEL	name
+SET	name	Carlos
+SET	age	25
+SET	city	Dallas
+SET	visits	1
+SET	visits	2
+SET	visits	3
+SET	visits	2
+SET	name	Carlos
+SET	school	UNT
+FLUSHDB
+SET	name	Carlos
+DEL	name
+SET	age	25
+SET	username	Carlos
+EXPIRE	username	1796617214751
+DEL	username
+SET	school	UNT
+SET	apple	fruit
+SET	banana	fruit
+SET	cherry	fruit
+SET	grape	fruit
+SET	orange	fruit
+SET	temporary	testing
+EXPIRE	temporary	1796617530880
+SET	name	Carlos
+FLUSHDB
+SET	age	25
+SET	school	UNT
+SET	apple	fruit
+SET	banana	fruit
+SET	cherry	fruit
+SET	grape	fruit
+SET	orange	fruit
+SET	temporary	testing
+EXPIRE	temporary	1796617530880
+SET	name	David
+DEL	temporary
+FLUSHDB
+HSET	student	name	Carlos
+HSET	student	major	ComputerScience
+FLUSHDB
+FLUSHDB
+HSET	student	name	Carlos
+HSET	student	major	ComputerScience
+RPUSH	colors	red
+RPUSH	colors	blue
