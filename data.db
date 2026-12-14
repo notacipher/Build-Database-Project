@@ -1,0 +1,126 @@
+SET	name	Carlos
+DEL	name
+SET	name	Carlos
+SET	age	25
+SET	city	Dallas
+SET	visits	1
+SET	visits	2
+SET	visits	3
+SET	visits	2
+SET	name	Carlos
+SET	school	UNT
+FLUSHDB
+SET	name	Carlos
+DEL	name
+SET	age	25
+SET	username	Carlos
+EXPIRE	username	1796617214751
+DEL	username
+SET	school	UNT
+SET	apple	fruit
+SET	banana	fruit
+SET	cherry	fruit
+SET	grape	fruit
+SET	orange	fruit
+SET	temporary	testing
+EXPIRE	temporary	1796617530880
+SET	name	Carlos
+FLUSHDB
+SET	age	25
+SET	school	UNT
+SET	apple	fruit
+SET	banana	fruit
+SET	cherry	fruit
+SET	grape	fruit
+SET	orange	fruit
+SET	temporary	testing
+EXPIRE	temporary	1796617530880
+SET	name	David
+DEL	temporary
+FLUSHDB
+HSET	student	name	Carlos
+HSET	student	major	ComputerScience
+FLUSHDB
+FLUSHDB
+HSET	student	name	Carlos
+HSET	student	major	ComputerScience
+RPUSH	colors	red
+RPUSH	colors	blue
+SET	key1	5bd5e1e9-0fc0-4195-aefa-4b8f90da480b
+SET	key1	6c1993c6-c5d8-48a3-9214-cccd1209c9e2
+SET	key1	4816565a-2554-43cd-83c4-86fc4aea6f46
+SET	key1	30d0f73b-658f-4459-9515-17b6f11bf04d
+SET	key1	c28d4fee-3d48-4b6a-a787-93f78cc12528
+SET	04385dfd-eb29-42b2-ad8a-6b0111be571d	a1d8f859-dc62-4749-9fd8-185d052dbddc
+DEL	04385dfd-eb29-42b2-ad8a-6b0111be571d
+SET	1bffc696-813a-4669-aa58-610b8e6d3939	7f8ffb7f-5aab-455f-990a-3daf585b590d
+SET	9e4cf09d-6e09-4d18-a091-5f454e8b4194	1ad22d78-b4dc-4a5f-9e89-a6de61ffd1d5
+SET	d49cd6c0-c9d2-4c2f-9881-f43c642d4fa0	114e1807-df04-470b-92bf-ccc5888ead61
+SET	53c8fdf5-317f-4d74-bc91-af07fb25e446	c249c9d9-4afc-472e-8841-b9a3ffed63bf
+EXPIRE	53c8fdf5-317f-4d74-bc91-af07fb25e446	1797283292409
+DEL	53c8fdf5-317f-4d74-bc91-af07fb25e446
+FLUSHDB
+SET	a	54cf4da2-9dd2-4167-8e8e-e0618f10b9c4
+SET	b	b5a1ff50-9eae-499e-9b95-a5b99eda2184
+SET	c	2488b44e-001e-4324-98dc-cdd543cb67ef
+SET	d	f364c68f-01ad-45e9-bc1f-7b8610e3d729
+SET	e	72e0d5b0-f60f-4e83-9075-a83753d39adb
+TXBEGIN
+FLUSHDB
+SET	a	54cf4da2-9dd2-4167-8e8e-e0618f10b9c4
+SET	b	b5a1ff50-9eae-499e-9b95-a5b99eda2184
+SET	c	2488b44e-001e-4324-98dc-cdd543cb67ef
+SET	d	f364c68f-01ad-45e9-bc1f-7b8610e3d729
+SET	e	72e0d5b0-f60f-4e83-9075-a83753d39adb
+SET	bf5f8dcd-7794-4747-a5b0-8501d3dff68d	d2e04ed3-0433-4d6b-b09e-5593b367e432
+TXCOMMIT
+HSET	b9bf86cb-7d03-4eed-b63a-594327808da7	field1	hashval1
+HSET	b9bf86cb-7d03-4eed-b63a-594327808da7	field2	hashval2
+LPUSH	e361af73-c2ae-4254-a2cc-f5a5ae3387c6	item1
+RPUSH	e361af73-c2ae-4254-a2cc-f5a5ae3387c6	item2
+LPUSH	e361af73-c2ae-4254-a2cc-f5a5ae3387c6	item3
+SET	e341c77a-b999-41dd-92b1-bea03fe9e314	1
+SET	e341c77a-b999-41dd-92b1-bea03fe9e314	2
+SET	e341c77a-b999-41dd-92b1-bea03fe9e314	1
+SET	9221468d-c1ca-4437-8603-fd2ede783a34	e3978740-2263-49cb-abe6-7d003e52db25
+SET	4a15a24a-9904-4add-887e-b7f3710285b0	041e3061-50aa-4483-88eb-dd22505d8004
+FLUSHDB
+SET	key1	aac8913a-f0b6-4371-9fab-c1295db89cfe
+SET	key1	2422dfa6-2fa6-48bf-b70e-f22d8c36bdb6
+SET	key1	b72d65c6-3d46-4bc3-b618-06f084dc1cc8
+SET	key1	491fe9f1-d6af-495f-a32c-e57c00c08157
+SET	key1	d072f0e8-22d4-4718-ad56-79009bd573b4
+SET	1077acfc-1569-4fbf-a8f8-34ae2e954a7c	5e879473-c8ea-4480-bcac-0f1be721b95c
+DEL	1077acfc-1569-4fbf-a8f8-34ae2e954a7c
+SET	27b2c80a-d08f-4e37-8441-a02c37d73bb6	e148b79a-096c-48ee-963b-da04f945d72f
+SET	5dd6ba57-b670-4fff-906e-75c53ff0f51b	18ed2d66-3a99-4b8d-bd8f-34e02eba58e1
+SET	97536515-f6d2-4e5f-a0cb-446100e7eec6	394ab45a-ca3d-4518-931d-5f4df02d56ea
+SET	81d01fdc-58b6-4ae7-90a9-81e75fd5beb5	025b69e3-09cc-40a4-bd78-cfb874fa86e5
+EXPIRE	81d01fdc-58b6-4ae7-90a9-81e75fd5beb5	1797283467630
+DEL	81d01fdc-58b6-4ae7-90a9-81e75fd5beb5
+FLUSHDB
+SET	a	069ece64-ee37-4433-a158-df03204e8bda
+SET	b	0bd90930-2eda-49ae-9135-c9375fce768c
+SET	c	135a55fd-f170-4fcf-99ef-375e8f2bdda5
+SET	d	8ca8c4aa-e99e-4684-927b-e97dffd6fabe
+SET	e	06aa172d-23df-4e03-a61d-f098da982440
+TXBEGIN
+FLUSHDB
+SET	a	069ece64-ee37-4433-a158-df03204e8bda
+SET	b	0bd90930-2eda-49ae-9135-c9375fce768c
+SET	c	135a55fd-f170-4fcf-99ef-375e8f2bdda5
+SET	d	8ca8c4aa-e99e-4684-927b-e97dffd6fabe
+SET	e	06aa172d-23df-4e03-a61d-f098da982440
+SET	a47a43fb-d31b-44aa-a63e-4d7f4453868f	76ccd0e7-851e-4b92-a6f9-22b86b3ad87a
+TXCOMMIT
+HSET	18dcf937-9815-460d-b63a-3f6f22931593	field1	hashval1
+HSET	18dcf937-9815-460d-b63a-3f6f22931593	field2	hashval2
+LPUSH	40450ba6-7936-4b72-b58c-2026b4ef4a39	item1
+RPUSH	40450ba6-7936-4b72-b58c-2026b4ef4a39	item2
+LPUSH	40450ba6-7936-4b72-b58c-2026b4ef4a39	item3
+SET	e3076548-5cac-4c2a-a6ae-ba2e9f29ec22	1
+SET	e3076548-5cac-4c2a-a6ae-ba2e9f29ec22	2
+SET	e3076548-5cac-4c2a-a6ae-ba2e9f29ec22	1
+SET	6204dd77-df09-40fe-9843-603e80b71846	aaeaf8cb-7eee-4e7b-a9ac-0bd9e7c75567
+SET	b7d97170-4028-4945-8693-d6735a6fd9da	e82d50a8-0f51-42da-8fa5-c33d68dcc155
+FLUSHDB
